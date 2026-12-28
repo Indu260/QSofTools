@@ -1,0 +1,10 @@
+import qrcode
+
+data = "Welcome to Python Programming!"
+
+img = qrcode.make(data)
+
+img.save("welcome.png")
+
+print("QR Code generated successfully!")
+
